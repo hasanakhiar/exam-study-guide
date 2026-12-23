@@ -37,13 +37,13 @@ exam-study-guide/
 Works with Antigravity, Claude Code, Codex, Cursor, and other `SKILL.md`-compatible agents:
 
 ```bash
-npx skills add <your-username>/exam-study-guide
+npx skills add hasanakhiar/exam-study-guide
 ```
 
 ### Option 2: Manual global install (Antigravity)
 **macOS / Linux:**
 ```bash
-git clone https://github.com/<your-username>/exam-study-guide.git /tmp/exam-study-guide
+git clone https://github.com/hasanakhiar/exam-study-guide.git /tmp/exam-study-guide
 mkdir -p ~/.gemini/config/skills
 cp -R /tmp/exam-study-guide/skills/exam-study-guide ~/.gemini/config/skills/
 rm -rf /tmp/exam-study-guide
@@ -51,7 +51,7 @@ rm -rf /tmp/exam-study-guide
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<your-username>/exam-study-guide.git $env:TEMP\exam-study-guide
+git clone https://github.com/hasanakhiar/exam-study-guide.git $env:TEMP\exam-study-guide
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.gemini\config\skills"
 Copy-Item -Recurse -Force "$env:TEMP\exam-study-guide\skills\exam-study-guide" "$env:USERPROFILE\.gemini\config\skills\"
 Remove-Item -Recurse -Force "$env:TEMP\exam-study-guide"
